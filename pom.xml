@@ -40,7 +40,7 @@
   </scm>
 
   <properties>
-    <analysis-model.version>14.21.0</analysis-model.version>
+    <analysis-model.version>14.22.0</analysis-model.version>
     <hpi.bundledArtifacts>Saxon-HE,analysis-model,bcel,cglib,checker-qual,commons-digester3,encoder,jspecify,log4j-api,nice-xml-messages,pcollections,pmd-core,pmd-java,spotbugs,violations-lib,violations-lib-coverty,violations-lib-sarif,xercesImpl,xml-apis,xmlresolver,xmlresolver</hpi.bundledArtifacts>
     <hpi.strictBundledArtifacts>true</hpi.strictBundledArtifacts>
 
